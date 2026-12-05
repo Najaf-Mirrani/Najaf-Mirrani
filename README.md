@@ -1,6 +1,6 @@
 ## Hi, I'm Najaf Ali
 
-**Senior Full Stack & AI-Native Engineer** in The Hague, Netherlands. 7+ years building secure, cloud-native platforms end to end, across the Netherlands, UAE, UK and Pakistan.
+**Senior Full Stack & AI-Native Engineer** · [portfolio](https://portfolio.najafalimirrani.workers.dev) · in The Hague, Netherlands. 7+ years building secure, cloud-native platforms end to end, across the Netherlands, UAE, UK and Pakistan.
 
 Currently **Innovation Engineer at [Fugro](https://www.fugro.com)**, where I architect **VirGeo®**, an enterprise platform for secure exchange of geotechnical and geospatial data between global teams and client organizations. I also introduced our team's agentic development workflow with Claude Code, custom MCP servers, human review and test gates.
 
@@ -58,4 +58,4 @@ Currently **Innovation Engineer at [Fugro](https://www.fugro.com)**, where I arc
 
 ### Find me
 
-[LinkedIn](https://www.linkedin.com/in/najaf-ali-mirrani/) · [Songplace.io](https://www.songplace.io/) · najafalimirrani@gmail.com
+[Portfolio](https://portfolio.najafalimirrani.workers.dev) · [LinkedIn](https://www.linkedin.com/in/najaf-ali-mirrani/) · [Songplace.io](https://www.songplace.io/) · najafalimirrani@gmail.com
